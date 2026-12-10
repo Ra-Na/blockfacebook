@@ -219,6 +219,7 @@ add list=blacklist4 address=57.145.30.0/23
 add list=blacklist4 address=57.145.32.0/23
 add list=blacklist4 address=57.145.34.0/23
 add list=blacklist4 address=57.145.36.0/23
+add list=blacklist4 address=57.145.38.0/23
 add list=blacklist4 address=66.220.144.0/20
 add list=blacklist4 address=66.220.144.0/21
 add list=blacklist4 address=66.220.152.0/21
