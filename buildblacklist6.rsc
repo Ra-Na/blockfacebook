@@ -548,6 +548,7 @@ add list=blacklist6 address=2a03:2880:f393::/48
 add list=blacklist6 address=2a03:2880:f394::/48
 add list=blacklist6 address=2a03:2880:f395::/48
 add list=blacklist6 address=2a03:2880:f396::/48
+add list=blacklist6 address=2a03:2880:f397::/48
 add list=blacklist6 address=2a03:2880:f800::/48
 add list=blacklist6 address=2a03:2880:f801::/48
 add list=blacklist6 address=2a03:2880:f802::/48
